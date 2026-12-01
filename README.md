@@ -143,13 +143,3 @@ docker run -p 8000:8000 -v "$(pwd)/data:/app/data" appointment-no-show
 
 The mounted `data/` folder keeps `predictions.db` after the container stops.
 
-## Roadmap
-
-- [x] Data cleaning and exploratory analysis
-- [x] Baseline model and evaluation
-- [x] FastAPI service with Pydantic validation and SQLite logging
-- [x] Unit tests (pytest)
-- [x] Docker
-- [x] Streamlit dashboard
-- [ ] Compare stronger models (Random Forest, gradient boosting)
-- [ ] PostgreSQL and cloud deployment
